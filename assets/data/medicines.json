@@ -1,0 +1,245 @@
+[
+  {
+    "uuid": "bd-med-001",
+    "brand_name": "Napa Extend",
+    "generic_name": "Paracetamol",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "665mg",
+    "form": "Extended-Release Tablet",
+    "indications": [
+      "Mild to moderate pain relief",
+      "Fever reduction",
+      "Headache",
+      "Toothache",
+      "Musculoskeletal pain"
+    ],
+    "side_effects": [
+      "Hepatotoxicity (overdose)",
+      "Nausea",
+      "Skin rash (rare)",
+      "Thrombocytopenia (rare)"
+    ],
+    "contraindications": [
+      "Severe hepatic impairment",
+      "Known hypersensitivity to paracetamol",
+      "Chronic alcoholism"
+    ],
+    "adult_dosage": "1 tablet every 8 hours (max 3 tablets/day). Do not crush or chew.",
+    "child_dosage": "Not recommended for children under 12 years",
+    "fda_pregnancy_category": "B",
+    "storage_instructions": "Store below 30°C, away from moisture and light.",
+    "is_otc": true
+  },
+  {
+    "uuid": "bd-med-002",
+    "brand_name": "Seclo",
+    "generic_name": "Omeprazole",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "strength": "20mg",
+    "form": "Capsule",
+    "indications": [
+      "Peptic ulcer disease",
+      "Gastroesophageal reflux disease (GERD)",
+      "Zollinger-Ellison syndrome",
+      "H. pylori eradication (combination therapy)",
+      "NSAID-induced gastric ulcer prevention"
+    ],
+    "side_effects": [
+      "Headache",
+      "Diarrhea",
+      "Nausea",
+      "Abdominal pain",
+      "Hypomagnesemia (long-term use)",
+      "Clostridium difficile infection (rare)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to omeprazole or benzimidazoles",
+      "Concurrent use with rilpivirine-containing products"
+    ],
+    "adult_dosage": "20–40mg once daily before breakfast for 4–8 weeks",
+    "child_dosage": "0.7–3.3 mg/kg/day (age ≥1 year)",
+    "fda_pregnancy_category": "C",
+    "storage_instructions": "Store at 15–30°C in a dry place.",
+    "is_otc": false
+  },
+  {
+    "uuid": "bd-med-003",
+    "brand_name": "Ace",
+    "generic_name": "Paracetamol",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "strength": "500mg",
+    "form": "Tablet",
+    "indications": [
+      "Fever",
+      "Mild to moderate pain",
+      "Post-immunization pyrexia"
+    ],
+    "side_effects": [
+      "Liver damage (overdose)",
+      "Allergic reactions (rare)"
+    ],
+    "contraindications": [
+      "Hepatic failure",
+      "Hypersensitivity"
+    ],
+    "adult_dosage": "500–1000mg every 4–6 hours (max 4g/day)",
+    "child_dosage": "10–15 mg/kg every 4–6 hours",
+    "fda_pregnancy_category": "B",
+    "storage_instructions": "Store below 25°C.",
+    "is_otc": true
+  },
+  {
+    "uuid": "bd-med-004",
+    "brand_name": "Sergel",
+    "generic_name": "Esomeprazole",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "strength": "20mg",
+    "form": "Capsule",
+    "indications": [
+      "GERD",
+      "Erosive esophagitis",
+      "H. pylori eradication",
+      "Prevention of NSAID-associated gastric ulcer"
+    ],
+    "side_effects": [
+      "Headache",
+      "Diarrhea",
+      "Flatulence",
+      "Hypomagnesemia (long-term)",
+      "Bone fracture risk (long-term)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to esomeprazole or proton pump inhibitors",
+      "Concurrent nelfinavir use"
+    ],
+    "adult_dosage": "20–40mg once daily for 4–8 weeks",
+    "child_dosage": "10mg once daily (1–11 years), 20–40mg (12–17 years)",
+    "fda_pregnancy_category": "B",
+    "storage_instructions": "Store at 25°C (77°F); excursions permitted to 15–30°C.",
+    "is_otc": false
+  },
+  {
+    "uuid": "bd-med-005",
+    "brand_name": "Azmasol",
+    "generic_name": "Salbutamol",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "strength": "100mcg/dose",
+    "form": "Inhaler",
+    "indications": [
+      "Bronchial asthma",
+      "COPD bronchospasm",
+      "Exercise-induced bronchospasm",
+      "Acute severe asthma (nebulized)"
+    ],
+    "side_effects": [
+      "Tremor",
+      "Tachycardia",
+      "Headache",
+      "Hypokalemia (high dose)",
+      "Palpitations"
+    ],
+    "contraindications": [
+      "Hypersensitivity to salbutamol",
+      "Tachyarrhythmias"
+    ],
+    "adult_dosage": "1–2 puffs (100–200mcg) up to 4 times daily for relief",
+    "child_dosage": "1 puff (100mcg) up to 4 times daily",
+    "fda_pregnancy_category": "C",
+    "storage_instructions": "Store below 30°C. Protect from frost and direct sunlight.",
+    "is_otc": false
+  },
+  {
+    "uuid": "bd-med-006",
+    "brand_name": "Amdocal",
+    "generic_name": "Amlodipine Besylate",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "strength": "5mg",
+    "form": "Tablet",
+    "indications": [
+      "Hypertension",
+      "Chronic stable angina",
+      "Vasospastic angina (Prinzmetal's)"
+    ],
+    "side_effects": [
+      "Peripheral edema",
+      "Headache",
+      "Flushing",
+      "Dizziness",
+      "Palpitations"
+    ],
+    "contraindications": [
+      "Cardiogenic shock",
+      "Severe aortic stenosis",
+      "Hypersensitivity to amlodipine"
+    ],
+    "adult_dosage": "5–10mg once daily",
+    "child_dosage": "2.5–5mg once daily (6–17 years)",
+    "fda_pregnancy_category": "C",
+    "storage_instructions": "Store below 30°C in a dry place.",
+    "is_otc": false
+  },
+  {
+    "uuid": "bd-med-007",
+    "brand_name": "Metfin",
+    "generic_name": "Metformin Hydrochloride",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "strength": "500mg",
+    "form": "Tablet",
+    "indications": [
+      "Type 2 diabetes mellitus",
+      "Polycystic ovary syndrome (PCOS)",
+      "Pre-diabetes (off-label)"
+    ],
+    "side_effects": [
+      "Nausea",
+      "Diarrhea",
+      "Abdominal discomfort",
+      "Lactic acidosis (rare, serious)",
+      "Vitamin B12 deficiency (long-term)"
+    ],
+    "contraindications": [
+      "eGFR < 30 mL/min/1.73m²",
+      "Acute or chronic metabolic acidosis",
+      "Radiological contrast studies (hold 48h)",
+      "Hepatic failure"
+    ],
+    "adult_dosage": "500mg twice daily with meals; titrate up to 2000mg/day",
+    "child_dosage": "500mg once daily with evening meal (age ≥10 years)",
+    "fda_pregnancy_category": "B",
+    "storage_instructions": "Store below 25°C. Keep away from moisture.",
+    "is_otc": false
+  },
+  {
+    "uuid": "bd-med-008",
+    "brand_name": "Cef-3",
+    "generic_name": "Ceftriaxone Sodium",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "1g",
+    "form": "Injection (IV/IM)",
+    "indications": [
+      "Serious bacterial infections",
+      "Community-acquired pneumonia",
+      "Meningitis",
+      "Septicemia",
+      "Gonorrhea",
+      "Surgical prophylaxis"
+    ],
+    "side_effects": [
+      "Diarrhea",
+      "Hypersensitivity reactions",
+      "Biliary sludge/pseudolithiasis",
+      "Pain at injection site",
+      "Eosinophilia"
+    ],
+    "contraindications": [
+      "Hypersensitivity to cephalosporins or penicillins (cross-reactivity)",
+      "Neonates with hyperbilirubinemia",
+      "Concurrent IV calcium in neonates"
+    ],
+    "adult_dosage": "1–2g IV/IM once daily; severe infections 4g/day",
+    "child_dosage": "50–100 mg/kg/day (max 4g/day)",
+    "fda_pregnancy_category": "B",
+    "storage_instructions": "Store powder below 25°C. Reconstituted solution stable 6h at room temp.",
+    "is_otc": false
+  }
+]
